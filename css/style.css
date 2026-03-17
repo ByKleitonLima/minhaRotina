@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.inter-regular {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Inter;
+}
+
+body {
+    background-color: #F0EDF2;
+}
+
+header {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header img {
+    width: 240px;
+    height: auto;
+}
+
+.todo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -25px;
+}
+
+.addTodo {
+    background-color: #F0EDF2;
+    width: 618px;
+    height: 50px;
+    border: none;
+    padding-left: 18px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #E0DCE4;
+    color: #6B6572;
+    margin-right: 8px;
+}
+
+#app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    background-color: #1B17FF;
+    width: 110px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 8px;
+    color: #F0EDF2;
+    font-size: 14px;
+}
+
+.buttonImg {
+    margin-left: 8px;
+}
+
+.contador {
+    width: 736px;
+    margin-top: 66px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.contador p {
+    color: #6B6572;
+    font-size: 14px;
+}
+
+.contador div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 8px;
+}
+
+.value-left p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1B17FF;
+    width: 30px;
+    height: 22px;
+    color: #F0EDF2;
+    border-radius: 100%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.value-right p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BFE3D0;
+    width: 30px;
+    height: 22px;
+    color: #2D6C4A;
+    border-radius: 100%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.semTarefas {
+    width: 736px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.semTarefas img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+    opacity: 25%;
+}
+
+.semTarefas p {
+    color: #6B6572;
+    font-size: 14px;
+    margin-top: 4;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.tarefa {
+    width: 736px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #F0EDF2;
+    border: 1px solid #D1CBD7;
+    padding-left: 16px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.tarefa span {
+    flex: 1;
+    margin: 0 10px;
+    color: #262428;
+    font-size: 14px;
+    max-width: 636px;
+}
+
+.tarefa.concluida span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.tarefa.concluida {
+    background: #F0EDF2;
+    border-color: #D1CBD7;
+}
+
+.tarefa input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #1B17FF;
+    border-radius: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+}
+
+.tarefa input[type="checkbox"]:checked {
+    background: #479C6E;
+    border-color: #479C6E;
+}
+
+.tarefa input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 3px;
+    width: 5px;
+    height: 9px;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+    transform: rotate(45deg);
+}
+
+.tarefa button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media (max-width: 480px) {
+    .addTodo {
+        width: 267px;
+        height: 52px;
+    }
+
+    button {
+        width: 52px;
+        height: 52px;
+    }
+
+    button p {
+        display: none;
+    }
+
+    .buttonImg {
+        margin-left: 0px;
+    }
+
+    .contador {
+        width: 327px;
+        margin-top: 34px;
+    }
+
+    .tarefa {
+        width: 327px;
+        height: 75px;
+    }
+
+    .tarefa span {
+        max-width: 243px;
+    }
+
+    .tarefa button {
+        font-size: 12px;
+    }
+}
